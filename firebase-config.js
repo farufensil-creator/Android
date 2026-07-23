@@ -1,15 +1,9 @@
-// ============================================================
-// STEP: Paste your own Firebase project config here.
-// See README.md "Step 2" for exactly how to get these values.
-// It takes about 3 minutes and is free.
-// ============================================================
-
 const firebaseConfig = {
-  apiKey: "PASTE_YOUR_API_KEY",
-  authDomain: "PASTE_YOUR_PROJECT.firebaseapp.com",
-  databaseURL: "https://PASTE_YOUR_PROJECT-default-rtdb.firebaseio.com",
-  projectId: "PASTE_YOUR_PROJECT",
-  storageBucket: "PASTE_YOUR_PROJECT.appspot.com",
-  messagingSenderId: "PASTE_YOUR_SENDER_ID",
-  appId: "PASTE_YOUR_APP_ID"
+  apiKey: "AIzaSyAMPW02YmUg7wjmaHIDKQ3qxPomARZ7WIQ",
+  authDomain: "android-95b1d.firebaseapp.com",
+  databaseURL: "https://android-95b1d-default-rtdb.europe-west1.firebasedatabase.app",
+  projectId: "android-95b1d",
+  storageBucket: "android-95b1d.firebasestorage.app",
+  messagingSenderId: "999716380786",
+  appId: "1:999716380786:web:5d1444a1595d9a27fee2eb"
 };
